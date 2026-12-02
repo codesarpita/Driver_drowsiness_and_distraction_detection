@@ -5,7 +5,7 @@
 [![Flask](https://img.shields.io/badge/Flask-Web%20Dashboard-000000.svg)](https://flask.palletsprojects.com/)
 [![SQLite](https://img.shields.io/badge/SQLite-Event%20Log-003B57.svg)](https://www.sqlite.org/)
 
-![Driver Monitoring System](img/output.png)
+
 
 A real-time Computer Vision system for monitoring driver attention through a live webcam feed (`cv2.VideoCapture(0)`), detecting faces and eyes using official OpenCV Haar Cascades, estimating drowsiness and yawning via temporal tracking and mouth ROI image processing, and approximating distraction from head centroid drift.
 
